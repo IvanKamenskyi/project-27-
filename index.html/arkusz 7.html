@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Arkusz 1</title>
+    <style>
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #2b705f;
+            text-align: center;
+        }
+        .section {
+            background-color: #32c9af;
+            margin: 20px 0;
+            padding: 20px;
+            border-radius: 8px;
+        }
+    </style>
+    <div class="section">
+        <form method="GET" action="#">
+            <label for="miejsce">Miejsce wycieczki:</label>
+            <br>
+            <select id="miejsce" name="miejsce">
+                <option value="paryz">Paryz</option>
+                <option value="londyn">Londyn</option>
+                <option value="roma">Rzym</option>
+                <option value="barcelona">Barcelona</option>
+            </select>
+            <label for="dorosli">Ile doroslych?</label>
+            <br>
+            <input type="number" id="dorosli" name="dorosli" min="1" value="1">
+            <br>
+
+            <label for="dzieci">Ile dzieci?</label>
+            <br>
+            <input type="number" id="dzieci" name="dzieci" min="0" value="0">
+            <br>
+
+            <label for="termin">Termin:</label>
+            <br>
+            <input type="date" id="termin" name="termin">
+            <br>
+
+            <button type="submit">Symulacja ceny</button>
+        </form>
+    </div>
+
+
+    <p><a href="index.html" style="color: aquamarine;">Glowna strona</a></p>
+</body>
+</html>
